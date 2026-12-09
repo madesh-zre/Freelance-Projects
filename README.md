@@ -62,7 +62,7 @@ Developed a landing page for Robert Jenkins Growth Studio, focusing on a profess
 - Registration functionality
 - API integration
 
-**Live Demo:** [Add your Vercel deployment URL here]
+**Live Demo:** [https://robert-jenkins-growth-studio.vercel.app/]
 
 ---
 
